@@ -2,7 +2,9 @@
 
 This is the Wiki for the plugin PunishGUI.
 
-Below are the permissions of the plugin, the commands of the plugin, and configuration file things, with examples.
+Below are the permissions of the plugin, and the commands of the plugin.
+
+Configuration files are more explained in a tutorial that I've created, and that can be found **[here](youtube.)**
 
 ***
 
@@ -21,14 +23,3 @@ _Staff members need the permission of punishgui.use to be able to access this co
 * **version or ver** Gets the version of the plugin.
 * **reload or rl** If no arguments are applied after it, it will reload all config files.
   * You can add `settings, messages, or inventory` as the second argument to reload the specified file.
-
-***
-## Configuration Files
-
-_Below are all the default file, with added comments to explain how things work._
-
-### Settings.yml
-
-### Messages.yml
-
-### Inventory.yml
