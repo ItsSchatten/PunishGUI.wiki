@@ -4,7 +4,7 @@ This is the Wiki for the plugin PunishGUI.
 
 Below are the permissions of the plugin, and the commands of the plugin.
 
-Configuration files are more explained in a tutorial that I've created, and that can be found **[here](https://www.youtube.com/)**
+Configuration files are more explained in a tutorial that I've created, and that can be found **[here](https://www.youtube.com/watch?v=NrJCV0ZyUfA&t=1s&ab_channel=ItsSchatten)**
 
 ***
 
